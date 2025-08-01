@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "210701930051",
+    "project_id": "expensetracker-6857b",
+    "storage_bucket": "expensetracker-6857b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210701930051:android:b9ce693538826bd63d4ef6",
+        "android_client_info": {
+          "package_name": "com.vikash.expensetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAs7U_DH9Xgp1Zf9uQdzRRXDH8jedVlxHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
